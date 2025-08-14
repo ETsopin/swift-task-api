@@ -1,0 +1,4 @@
+generate:
+  - client
+  - types
+namingStrategy: idiomatic

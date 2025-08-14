@@ -1,0 +1,7 @@
+generate:
+  - types
+  - server
+namingStrategy: idiomatic
+additionalImports:
+  - Fluent
+  - Vapor
